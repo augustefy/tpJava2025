@@ -1,3 +1,5 @@
+package tp1;
+
 import java.util.*;
 
 public class PatientTheque {
@@ -25,6 +27,6 @@ public class PatientTheque {
 
     @Override
     public String toString() {
-        return "PatientTheque{" +"Patients=" + Patients + '}';
+        return "tp1.PatientTheque{" +"Patients=" + Patients + '}';
     }
 }

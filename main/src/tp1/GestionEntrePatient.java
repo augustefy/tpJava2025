@@ -1,3 +1,5 @@
+package tp1;
+
 public class GestionEntrePatient {
     private Saisisseur saisisseur;
     private Afficheur afficheur;

@@ -1,3 +1,5 @@
+package tp1;
+
 public class Patient {
     private String nom;
 
@@ -26,6 +28,6 @@ public class Patient {
 
     @Override
     public String toString() {
-        return "Patient{" + "nom='" + nom + "', num ='" +  numero + "'}";
+        return "tp1.Patient{" + "nom='" + nom + "', num ='" +  numero + "'}";
     }
 }

@@ -1,3 +1,5 @@
+package tp3;
+
 public class Afficheur {
     public void afficheurTest(){
         System.out.println(" hello world");

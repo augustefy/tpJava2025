@@ -1,5 +1,8 @@
-import java.awt.*;
-import java.util.Scanner;
+package tp4;
+
+import tp1.MenuDisplay;
+import tp1.PatientTheque;
+import tp1.StubPatient;
 
 public class Manager {
     public Manager() {
@@ -12,7 +15,6 @@ public class Manager {
         Afficheur afficheur = new Afficheur();
         MenuDisplay display= new MenuDisplay(afficheur);
         display.display();
-
 
     }
 

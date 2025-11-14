@@ -1,4 +1,4 @@
-
+package tp1;
 
 public class EntrePatientDisplay {
     private Afficheur display;
